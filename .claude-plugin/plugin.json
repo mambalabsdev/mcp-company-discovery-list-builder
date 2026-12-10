@@ -1,0 +1,46 @@
+{
+  "name": "mamba-company-discovery-list-builder",
+  "displayName": "Company Discovery List Builder",
+  "version": "1.2.1",
+  "description": "MCP server for the Mamba Labs Company Discovery List Builder actor on Apify. Market definition in, companies out: companies hiring for a role, or US SEC filers whose filings mention a phrase.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/company-discovery-list-builder",
+  "repository": "https://github.com/mambalabsdev/mcp-company-discovery-list-builder",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "list-building",
+    "company-discovery",
+    "apify",
+    "clay"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/company-discovery-list-builder",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-company-discovery-list-builder/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-company-discovery-list-builder": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-company-discovery-list-builder@1.2.1"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
