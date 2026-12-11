@@ -6,7 +6,7 @@
 
 MCP server for the Mamba Labs [Company Discovery List Builder](https://apify.com/mambalabs/company-discovery-list-builder) actor on Apify.
 
-Market in, companies out. Give it role keywords and a location and it returns the companies currently hiring for that. A second mode returns US SEC filers whose filings contain your phrase. No paid data source is involved.
+Market in, companies out. Give it role keywords and a location and it returns the companies currently hiring for that, each with a hiring tier and the share of its open jobs that match. A second mode returns US SEC filers whose filings contain your phrase. No paid data source is involved.
 
 ## Install
 
@@ -34,7 +34,7 @@ Get an Apify token at [console.apify.com/account/integrations](https://console.a
 
 ### `build_company_list`
 
-Market in, companies out. Give it role keywords and a location and it returns the companies currently hiring for that. A second mode returns US SEC filers whose filings contain your phrase. No paid data source is involved.
+Market in, companies out. Give it role keywords and a location and it returns the companies currently hiring for that, each with a hiring tier and the share of its open jobs that match. A second mode returns US SEC filers whose filings contain your phrase. No paid data source is involved.
 
 | Input | Type | Required | Notes |
 | --- | --- | --- | --- |
